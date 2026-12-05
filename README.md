@@ -27,7 +27,7 @@ Tested with a UNAS 2 running UniFi OS 6.0 and UniFi Drive 4.6.4.
 
 **Guarded writes.** Every action that changes the NAS first returns a *plan* and sends nothing. It only runs with `confirm=true`, after the user approves, and it is written to the audit log.
 
-Passwords, keys and tokens are redacted in responses.
+Passwords, keys and tokens are redacted in responses, and so are the names and emails of UniFi accounts (set `UNAS_SHOW_PERSONAL=true` to show them).
 
 ## Installation
 

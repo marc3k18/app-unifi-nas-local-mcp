@@ -22,7 +22,7 @@ from pathlib import Path
 from mcp.server.mcpserver import MCPServer
 from mcp.server.transport_security import TransportSecuritySettings
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 HERE = Path(__file__).resolve().parent
 PORT = int(os.environ.get("MCP_PORT", "8790"))
 LISTEN_HOST = os.environ.get("MCP_HOST", "127.0.0.1")
@@ -34,6 +34,9 @@ MAX_OUTPUT = 40_000
 DRIVE = "/proxy/drive"
 
 SECRET_KEYS = re.compile(r"(pass|secret|token|apikey|api_key|accesskey|access_key|applicationkey|credential|privatekey|refresh)", re.I)
+# Personal data of UniFi accounts (createdBy, owner...): hidden unless UNAS_SHOW_PERSONAL=true
+PERSONAL_KEYS = re.compile(r"^(email|firstname|lastname|fullname|full_name|first_name|last_name|avatar|username|phone)$", re.I)
+SHOW_PERSONAL = os.environ.get("UNAS_SHOW_PERSONAL", "false").lower() in ("1", "true", "yes")
 
 
 def _env_key(name):
@@ -51,10 +54,13 @@ def _audit(entry):
 
 
 def redact(o):
-    """Replace the value of sensitive fields (passwords, keys, tokens) with ***."""
+    """Replace the value of sensitive fields (passwords, keys, tokens, personal data of accounts) with ***."""
     if isinstance(o, dict):
-        return {k: ("***" if SECRET_KEYS.search(k) and isinstance(v, (str, int)) and not isinstance(v, bool) and v not in ("", None) else redact(v))
-                for k, v in o.items()}
+        def hide(k, v):
+            if not isinstance(v, (str, int)) or isinstance(v, bool) or v in ("", None):
+                return False
+            return bool(SECRET_KEYS.search(k)) or (not SHOW_PERSONAL and bool(PERSONAL_KEYS.match(k)))
+        return {k: ("***" if hide(k, v) else redact(v)) for k, v in o.items()}
     if isinstance(o, list):
         return [redact(x) for x in o]
     return o
@@ -194,7 +200,7 @@ mcp = MCPServer(
         "Local management of UniFi NAS (UNAS) devices through the internal UniFi Drive API (unofficial). "
         "Start with list_nas. Reads are free. Every write (start_, stop_, create_, update_, delete_ tools, raw_request other than GET) "
         "first returns a PLAN: show it to the user and wait for approval before calling again with confirm=true. "
-        "Passwords, keys and tokens are redacted in responses."
+        "Passwords, keys, tokens and personal data of accounts (names, emails) are redacted in responses."
     ),
 )
 
