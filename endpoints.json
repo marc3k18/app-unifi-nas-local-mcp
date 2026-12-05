@@ -1,0 +1,1042 @@
+[
+{
+"name": "ADMIN_ROLE_GROUPS_BASE",
+"path": "/api/v1/groups"
+},
+{
+"name": "BLACKLIST_BASE",
+"path": "/api/v1/blacklist"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_SETTINGS",
+"path": "/api/v1/services/settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_SMB_SETTINGS",
+"path": "/api/v1/services/smb/settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_SMB_ADVANCED_SETTINGS",
+"path": "/api/v1/services/smb/advanced-settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_TIME_MACHINE_SETTINGS",
+"path": "/api/v1/services/time-machine/settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_NFS_SETTINGS",
+"path": "/api/v1/services/nfs/settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_NFS_TEST_HOSTNAMES",
+"path": "/api/v1/services/nfs/test-hostnames"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_NFS_ADVANCED_SETTINGS",
+"path": "/api/v1/services/nfs/advanced-settings"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_NFS_ACTIVE_CONNECTIONS",
+"path": "/api/v1/services/nfs/active-connections"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_AD_INTEGRATION_SETTINGS",
+"path": "/api/v1/services/ad-integration/settings"
+},
+{
+"name": "DRIVE_ACL_SERVICE_SETTINGS",
+"path": "/api/v1/services/acl/settings"
+},
+{
+"name": "DRIVE_ACL_RESUME_MIGRATION",
+"path": "/api/v1/services/acl/migration"
+},
+{
+"name": "DRIVE_USERS_BASE",
+"path": "/api/v1/users"
+},
+{
+"name": "DRIVE_USERS_ME",
+"path": "/api/v1/users/me"
+},
+{
+"name": "DRIVE_USERS_QUICKSTART",
+"path": "/api/v1/users/me/quickstart"
+},
+{
+"name": "DRIVE_USERS_BY_ID",
+"path": "/api/v1/users/:id"
+},
+{
+"name": "DRIVE_USERS_INVITATION",
+"path": "/api/v1/users/:id/invitation"
+},
+{
+"name": "DRIVE_USERS_AVATAR",
+"path": "/api/v1/users/:id/avatar"
+},
+{
+"name": "ENCRYPTION_AUTH",
+"path": "/api/v1/encryption/storage/pools/:poolId/auth"
+},
+{
+"name": "ENCRYPTION_UNLOCK",
+"path": "/api/v1/encryption/storage/pools/:poolId/unlock"
+},
+{
+"name": "ENCRYPTION_PASSWORD",
+"path": "/api/v1/encryption/storage/pools/:poolId/password"
+},
+{
+"name": "ENCRYPTION_KEY",
+"path": "/api/v1/encryption/storage/pools/:poolId/key"
+},
+{
+"name": "ENCRYPTION_DRIVES",
+"path": "/api/v1/encryption/drives"
+},
+{
+"name": "ENCRYPTION_MYDRIVE",
+"path": "/api/v1/encryption/mydrive"
+},
+{
+"name": "ENCRYPTION_DRIVE_DECRYPTIONS",
+"path": "/api/v1/encryption/drive-decryptions"
+},
+{
+"name": "ENCRYPTION_QUERY",
+"path": "/api/v1/encryption/query"
+},
+{
+"name": "ENCRYPTION_TIME_ESTIMATION",
+"path": "/api/v1/encryption/time-estimation"
+},
+{
+"name": "ENCRYPTION_DRIVE_ERROR_DELETIONS",
+"path": "/api/v1/encryption/drive-error-deletions"
+},
+{
+"name": "ENCRYPTION_LOCKS",
+"path": "/api/v1/encryption/locks"
+},
+{
+"name": "ENCRYPTION_PASSWORDS",
+"path": "/api/v1/encryption/passwords"
+},
+{
+"name": "ENCRYPTION_PERSONAL_DRIVE_ERR_LIST",
+"path": "/api/v1/encryption/personal-drive-err-list/:driveId"
+},
+{
+"name": "ENCRYPTION_SHARED_DRIVE_ERR_LIST",
+"path": "/api/v1/encryption/shared-drive-err-list/:driveId"
+},
+{
+"name": "ENCRYPTION_DRIVES_MIGRATION",
+"path": "/api/v1/encryption/migration/drives"
+},
+{
+"name": "ENCRYPTION_DRIVES_MIGRATION_TIME_ESTIMATION",
+"path": "/api/v1/encryption/migration/drives/time-estimation"
+},
+{
+"name": "ENCRYPTION_MY_DRIVE_SNAPSHOTS_MIGRATION",
+"path": "/api/v1/encryption/migration/snapshots/mydrive/:snapshotId"
+},
+{
+"name": "ENCRYPTION_MY_DRIVE_SNAPSHOTS_MIGRATION_TIME_ESTIMATION",
+"path": "/api/v1/encryption/migration/snapshots/mydrive/:snapshotId/time-estimation"
+},
+{
+"name": "ENCRYPTION_SHARED_DRIVE_SNAPSHOTS_MIGRATION",
+"path": "/api/v1/encryption/migration/snapshots/shared/:sharedDriveName/:snapshotId"
+},
+{
+"name": "ENCRYPTION_SHARED_DRIVE_SNAPSHOTS_MIGRATION_TIME_ESTIMATION",
+"path": "/api/v1/encryption/migration/snapshots/shared/:sharedDriveName/:snapshotId/time-estimation"
+},
+{
+"name": "ENCRYPTION_MY_DRIVE_SNAPSHOTS_MIGRATION_RESTORATION",
+"path": "/api/v1/encryption/migration-restoration/snapshots/mydrive/:snapshotId"
+},
+{
+"name": "ENCRYPTION_SHARED_DRIVE_SNAPSHOTS_MIGRATION_RESTORATION",
+"path": "/api/v1/encryption/migration-restoration/snapshots/shared/:sharedDriveName/:snapshotId"
+},
+{
+"name": "FILE_ACTIVITY_ACTIVITIES",
+"path": "/api/v1/drives/:driveId/files/:filePath/activities"
+},
+{
+"name": "IDENTITY_ENTERPRISE_INFO",
+"path": "/api/v1/systems/identity-enterprise"
+},
+{
+"name": "REMOTE_BACKUP_ERROR_LISTS",
+"path": "/api/v1/remote-backup/error-lists/:errorListPath"
+},
+{
+"name": "REMOTE_BACKUP_TASKS",
+"path": "/api/v1/remote-backup/tasks"
+},
+{
+"name": "REMOTE_BACKUP_TASK_BY_ID",
+"path": "/api/v1/remote-backup/tasks/:taskId"
+},
+{
+"name": "REMOTE_BACKUP_TASK_DST_DIR_RENAME_REQUIRED_ALERT",
+"path": "/api/v1/remote-backup/tasks/:taskId/dst-dir-rename-required-alert"
+},
+{
+"name": "REMOTE_BACKUP_ACCOUNTS",
+"path": "/api/v1/remote-backup/accounts"
+},
+{
+"name": "REMOTE_BACKUP_ACCOUNT_BY_ID",
+"path": "/api/v1/remote-backup/accounts/:accountId"
+},
+{
+"name": "REMOTE_BACKUP_CHECK_ACCOUNT_STATUS",
+"path": "/api/v1/remote-backup/check-account/:accountId"
+},
+{
+"name": "REMOTE_BACKUP_RUN_TASK",
+"path": "/api/v1/remote-backup/run-task/:taskId"
+},
+{
+"name": "REMOTE_BACKUP_STOP_TASK",
+"path": "/api/v1/remote-backup/stop-task/:taskId"
+},
+{
+"name": "REMOTE_BACKUP_CHECK_TASK",
+"path": "/api/v1/remote-backup/check-task/:taskId"
+},
+{
+"name": "REMOTE_BACKUP_TASKS_BATCH_OPERATION",
+"path": "/api/v1/remote-backup/tasks-batch-operation"
+},
+{
+"name": "REMOTE_BACKUP_CONNECT",
+"path": "/api/v1/systems/remote-backup/connect"
+},
+{
+"name": "REMOTE_BACKUP_DESTINATIONS",
+"path": "/api/v1/systems/remote-backup/destinations/:remoteId/:path"
+},
+{
+"name": "REMOTE_BACKUP_BUCKETS",
+"path": "/api/v1/systems/remote-backup/destinations/:remoteId/buckets"
+},
+{
+"name": "REMOTE_BACKUP_DEVICE_AUTH_CONNECT",
+"path": "/api/v1/systems/remote-backup/device-auth-connect"
+},
+{
+"name": "REMOTE_BACKUP_CODE_AUTH_URL",
+"path": "/api/v1/systems/remote-backup/code-auth-url"
+},
+{
+"name": "REMOTE_BACKUP_DROPBOX_CODE_AUTH_COMPLETION",
+"path": "/api/v1/systems/remote-backup/dropbox-code-auth-completion"
+},
+{
+"name": "REMOTE_BACKUP_REGION_LIST",
+"path": "/api/v1/systems/remote-backup/region-list"
+},
+{
+"name": "REMOTE_BACKUP_REMOTE_ACCOUNTS",
+"path": "/api/v1/remote-backup/accounts"
+},
+{
+"name": "REMOTE_BACKUP_CONNECT_ACCOUNT_ID",
+"path": "/api/v1/systems/remote-backup/connect"
+},
+{
+"name": "RESOURCES_FILE_DOWNLOAD_UPLOAD",
+"path": "/api/v1/files:filePath"
+},
+{
+"name": "RESOURCES_RESOURCE",
+"path": "/api/v1/resources:filePath"
+},
+{
+"name": "RESOURCES_TRASH_RESOURCE",
+"path": "/api/v1/trash-resources:filePath"
+},
+{
+"name": "RESOURCES_SNAPSHOT_RESOURCE",
+"path": "/api/v1/snapshot-resources:filePath"
+},
+{
+"name": "RESOURCES_STREAMING_M3U8",
+"path": "/api/v1/streaming:filePath/vod.m3u8"
+},
+{
+"name": "RESOURCES_RESTORE_SNAPSHOT_ITEM",
+"path": "/api/v1/snapshot-resource-restorations"
+},
+{
+"name": "RESOURCES_RESTORE_SHARED_DRIVE_SNAPSHOT",
+"path": "/api/v1/snapshots/shared/:sharedDriveName/:snapshotId/restorations"
+},
+{
+"name": "RESOURCES_RESTORE_PERSONAL_DRIVE_SNAPSHOT",
+"path": "/api/v1/snapshots/mydrive/:snapshotId/restorations"
+},
+{
+"name": "RESOURCES_BATCH_OPERATION",
+"path": "/api/v1/resources/batch-operation"
+},
+{
+"name": "RESOURCES_MY_DRIVE_TRASH",
+"path": "/api/v1/trash-resources/trash/mydrive"
+},
+{
+"name": "RESOURCES_SHARED_DRIVE_TRASH",
+"path": "/api/v1/trash-resources/trash/shared/:sharedDriveName"
+},
+{
+"name": "SHARED_DRIVES_BASE",
+"path": "/api/v1/shared"
+},
+{
+"name": "SHARED_DRIVES_BY_NAME",
+"path": "/api/v1/shared/:sharedDriveName"
+},
+{
+"name": "SHARED_DRIVES_TRASH_DATA",
+"path": "/api/v1/trash-resources/trash/shared"
+},
+{
+"name": "FILE_SHARING_SETTINGS",
+"path": "/api/v1/file-sharing/settings"
+},
+{
+"name": "FILE_SHARING_LINKS",
+"path": "/api/v1/file-sharing/links"
+},
+{
+"name": "FILE_SHARING_LINK_BY_ID",
+"path": "/api/v1/file-sharing/links/:linkId"
+},
+{
+"name": "FILE_SHARING_ARCHIVES",
+"path": "/api/v1/file-sharing/links/:linkId/archives"
+},
+{
+"name": "FILE_SHARING_DOWNLOAD_FILE",
+"path": "/api/v1/file-sharing/links/:linkId/files/:resourcePath"
+},
+{
+"name": "FILE_SHARING_RESOURCE_LINK",
+"path": "/api/v1/file-sharing/resource-links/:path"
+},
+{
+"name": "SNAPSHOT_INSTANCES_SHARED_DRIVE_BASE",
+"path": "/api/v1/snapshots/shared/:sharedDriveName"
+},
+{
+"name": "SNAPSHOT_INSTANCES_SHARED_DRIVE_BY_ID",
+"path": "/api/v1/snapshots/shared/:sharedDriveName/:snapshotId"
+},
+{
+"name": "SNAPSHOT_INSTANCES_SHARED_DRIVE_LOCK",
+"path": "/api/v1/snapshots/shared/:sharedDriveName/:snapshotId/lock"
+},
+{
+"name": "SNAPSHOT_INSTANCES_MY_DRIVE_BASE",
+"path": "/api/v1/snapshots/mydrive"
+},
+{
+"name": "SNAPSHOT_INSTANCES_MY_DRIVE_BY_ID",
+"path": "/api/v1/snapshots/mydrive/:snapshotId"
+},
+{
+"name": "SNAPSHOT_INSTANCES_MY_DRIVE_LOCK",
+"path": "/api/v1/snapshots/mydrive/:snapshotId/lock"
+},
+{
+"name": "SNAPSHOT_INSTANCES_PERSONAL_DRIVE_BASE",
+"path": "/api/v1/snapshots/personal/:userId"
+},
+{
+"name": "SNAPSHOT_SETTINGS_GET_ALL",
+"path": "/api/v1/systems/snapshot"
+},
+{
+"name": "SNAPSHOT_SETTINGS_GET_MY_DRIVE",
+"path": "/api/v1/systems/snapshot/mydrive"
+},
+{
+"name": "SNAPSHOT_SETTINGS_OPERATION_SHARED_DRIVE",
+"path": "/api/v1/snapshot-settings/shared/:sharedDriveName"
+},
+{
+"name": "SNAPSHOT_SETTINGS_OPERATION_PERSONAL_DRIVE",
+"path": "/api/v1/snapshot-settings/personal/:userId"
+},
+{
+"name": "SNAPSHOT_SETTINGS_OPERATION_MY_DRIVE",
+"path": "/api/v1/snapshot-settings/mydrive"
+},
+{
+"name": "SNAPSHOT_SYSTEM_SNAPSHOT_BUSY_DAYS",
+"path": "/api/v1/systems/snapshot/schedule-overview/busy-days"
+},
+{
+"name": "SNAPSHOT_SYSTEM_STORAGE_MY_DRIVE",
+"path": "/api/v1/systems/storage/snapshot/mydrive"
+},
+{
+"name": "SNAPSHOT_SYSTEM_STORAGE_DRIVE",
+"path": "/api/v1/systems/storage/snapshot/drives/:driveId/:snapshotId"
+},
+{
+"name": "SNAPSHOT_DELETION",
+"path": "/api/v1/snapshot-deletion"
+},
+{
+"name": "STORAGE_SYSTEM_STORAGE",
+"path": "/api/v1/systems/storage"
+},
+{
+"name": "STORAGE_PERSONAL_STORAGE",
+"path": "/api/v1/systems/storage/personal"
+},
+{
+"name": "STORAGE_PERSONAL_STORAGE_BATCH_OPERATION",
+"path": "/api/v1/systems/storage/personal/batch-operation"
+},
+{
+"name": "STORAGE_PERSONAL_STORAGE_TRANSFER",
+"path": "/api/v1/systems/storage/personal/transfer"
+},
+{
+"name": "STORAGE_PERSONAL_STORAGE_BY_ID",
+"path": "/api/v1/systems/storage/personal/:storageId"
+},
+{
+"name": "STORAGE_PERSONAL_STORAGE_FILES",
+"path": "/api/v1/systems/storage/personal/:storageId/files"
+},
+{
+"name": "STORAGE_SHARED_STORAGE",
+"path": "/api/v1/systems/storage/shared"
+},
+{
+"name": "STORAGE_SHARED_STORAGE_BATCH_OPERATION",
+"path": "/api/v1/systems/storage/shared/batch-operation"
+},
+{
+"name": "STORAGE_SHARED_STORAGE_FILES",
+"path": "/api/v1/systems/storage/shared/:storageName/files"
+},
+{
+"name": "SYSLOGS_ACCESS",
+"path": "/api/v1/access"
+},
+{
+"name": "SYSTEMS_INFO",
+"path": "/api/v1/systems/info"
+},
+{
+"name": "SYSTEMS_STORAGE_IO_STATS",
+"path": "/api/v1/systems/storage-io-stats"
+},
+{
+"name": "SYSTEMS_PERFORMANCE",
+"path": "/api/v1/systems/performance/file-operations"
+},
+{
+"name": "FILES",
+"path": "/api/v1/files"
+},
+{
+"name": "FILES_ARCHIVES",
+"path": "/api/v1/archives"
+},
+{
+"name": "FILES_PERSONAL_DRIVE_ARCHIVES",
+"path": "/api/v1/systems/storage/personal/:storageProfileId/archives"
+},
+{
+"name": "FILES_SHARED_DRIVE_ARCHIVES",
+"path": "/api/v1/systems/storage/shared/:sharedDriveName/archives"
+},
+{
+"name": "ENTERPRISE_FABRIC_SITE_OVERVIEW",
+"path": "/api/v1/organizations/:orgId/fabrics/drive/sites/overview"
+},
+{
+"name": "ENTERPRISE_FABRIC_CLOUD_EVENTS",
+"path": "/api/v1/organizations/:orgId/fabrics/drive/sites/events"
+},
+{
+"name": "DRIVE_ACCESS_SERVICES_RSYNC_SETTINGS",
+"path": "/api/v2/services/rsync/settings"
+},
+{
+"name": "DRIVE_ACL_DRIVE_ACL_ENABLE",
+"path": "/api/v2/drives/:driveId/acl/enable"
+},
+{
+"name": "DRIVE_ACL",
+"path": "/api/v2/drives/:driveId/acl"
+},
+{
+"name": "DRIVE_ACL_FILE_ACL",
+"path": "/api/v2/drives/:driveId/files/:filePath/acl"
+},
+{
+"name": "DRIVE_ACL_SETTINGS",
+"path": "/api/v2/acl/settings"
+},
+{
+"name": "DRIVE_ACL_JOBS",
+"path": "/api/v2/acl/jobs"
+},
+{
+"name": "DRIVE_ACL_JOB",
+"path": "/api/v2/acl/jobs/:jobId"
+},
+{
+"name": "DRIVE_ACL_ERROR_LIST",
+"path": "/api/v2/acl/jobs/:jobId/error-list"
+},
+{
+"name": "DRIVE_ACL_BATCH_DELETE_JOBS",
+"path": "/api/v2/acl/jobs/batch-delete"
+},
+{
+"name": "DRIVES_BASE",
+"path": "/api/v2/drives"
+},
+{
+"name": "DRIVES_BY_ID",
+"path": "/api/v2/drives/:driveId"
+},
+{
+"name": "DRIVES_MEMBERS",
+"path": "/api/v2/drives/:driveId/members"
+},
+{
+"name": "DRIVES_GROUP_PERMISSIONS",
+"path": "/api/v2/drives/:driveId/group-permissions"
+},
+{
+"name": "DRIVES_EJECT",
+"path": "/api/v2/drives/:driveId/eject"
+},
+{
+"name": "DRIVES_FORMAT",
+"path": "/api/v2/drives/:driveId/format"
+},
+{
+"name": "DRIVES_DEDUPLICATION_TASKS",
+"path": "/api/v2/drives/deduplication-ratio-estimations"
+},
+{
+"name": "DRIVES_DEDUPLICATION_RATIO_ESTIMATIONS",
+"path": "/api/v2/drives/:driveId/deduplication-ratio-estimations"
+},
+{
+"name": "DRIVES_DEDUPLICATION_TASK",
+"path": "/api/v2/drives/:driveId/deduplication-ratio-estimations/:taskId"
+},
+{
+"name": "DRIVES_FOLDER_CHILDREN",
+"path": "/api/v2/drives/:driveId/files/:path/children"
+},
+{
+"name": "DRIVE_USERS_USER_STATES",
+"path": "/api/v2/users/me/states/:stateName"
+},
+{
+"name": "HEALTH_MONITOR_STORAGE_DISKS_SMART_TESTS",
+"path": "/api/v2/storage/disks/:slotId/smart-tests"
+},
+{
+"name": "HEALTH_MONITOR_STORAGE_DISKS_SMART_TEST_DELETION",
+"path": "/api/v2/storage/disks/:slotId/smart-tests"
+},
+{
+"name": "HEALTH_MONITOR_STORAGE_CACHE_SLOTS_SMART_TESTS",
+"path": "/api/v2/storage/cache-slots/:slotId/smart-tests"
+},
+{
+"name": "HEALTH_MONITOR_STORAGE_CACHE_SLOTS_SMART_TEST_DELETION",
+"path": "/api/v2/storage/cache-slots/:slotId/smart-tests"
+},
+{
+"name": "HEALTH_MONITOR_SYSTEM_DISK_STATS",
+"path": "/api/v2/systems/disk-stats"
+},
+{
+"name": "INSTANT_SUPPORT_ISSUES",
+"path": "/api/v2/instant-support-issues"
+},
+{
+"name": "INSTANT_SUPPORT_ISSUES_ISSUE_BY_KEY",
+"path": "/api/v2/instant-support-issues/:key"
+},
+{
+"name": "ISCSI_LUNS_BASE",
+"path": "/api/v2/iscsi/luns"
+},
+{
+"name": "ISCSI_LUNS_BY_ID",
+"path": "/api/v2/iscsi/luns/:lunId"
+},
+{
+"name": "ISCSI_HOST_GROUPS_BASE",
+"path": "/api/v2/iscsi/host-groups"
+},
+{
+"name": "ISCSI_HOST_GROUPS_BY_ID",
+"path": "/api/v2/iscsi/host-groups/:hostGroupId"
+},
+{
+"name": "M365_APPLICATIONS_BASE",
+"path": "/api/v2/m365-backup/applications"
+},
+{
+"name": "M365_APPLICATIONS_USERS",
+"path": "/api/v2/m365-backup/applications/:appId/users"
+},
+{
+"name": "M365_TENANTS_INIT",
+"path": "/api/v2/m365-backup/oauth2/initiate"
+},
+{
+"name": "M365_TENANTS_BASE",
+"path": "/api/v2/m365-backup/tenants"
+},
+{
+"name": "M365_TENANTS_BY_ID",
+"path": "/api/v2/m365-backup/tenants/:tenantId"
+},
+{
+"name": "M365_TENANTS_USERS",
+"path": "/api/v2/m365-backup/tenants/:tenantId/users"
+},
+{
+"name": "M365_TASKS_BASE",
+"path": "/api/v2/m365-backup/tasks"
+},
+{
+"name": "M365_TASKS_BY_ID",
+"path": "/api/v2/m365-backup/tasks/:taskId"
+},
+{
+"name": "M365_TASKS_ENCRYPTION",
+"path": "/api/v2/m365-backup/tasks/encryption"
+},
+{
+"name": "M365_TASKS_UPDATE_USERS",
+"path": "/api/v2/m365-backup/tasks/:taskId/user-backups"
+},
+{
+"name": "M365_TASKS_DELETE_USER_UCS_BACKUP_DATA",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/delete-ucs-data"
+},
+{
+"name": "M365_TASKS_USERS",
+"path": "/api/v2/m365-backup/tasks/:taskId/users"
+},
+{
+"name": "M365_TASKS_RUN_BACKUP",
+"path": "/api/v2/m365-backup/tasks/:taskId/run-backup"
+},
+{
+"name": "M365_TASKS_CANCEL_BACKUP",
+"path": "/api/v2/m365-backup/tasks/:taskId/cancel-backup"
+},
+{
+"name": "M365_TASKS_REMOVE_USER_ALL_BACKUP_DATA",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/delete-data"
+},
+{
+"name": "M365_TASKS_REMOVE_USER_UCS_DATA",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/delete-ucs-data"
+},
+{
+"name": "M365_TASKS_LOCK_TIME_POINT",
+"path": "/api/v2/m365-backup/tasks/:taskId/protection/locks"
+},
+{
+"name": "M365_TASKS_UNLOCK_TIME_POINT",
+"path": "/api/v2/m365-backup/tasks/:taskId/protection/locks/:lockId"
+},
+{
+"name": "M365_TASKS_PROTECTED_USER_COUNT",
+"path": "/api/v2/m365-backup/tasks/:taskId/protection/preview"
+},
+{
+"name": "M365_TASKS_VERSION_TIME_POINTS",
+"path": "/api/v2/m365-backup/tasks/:taskId/protection/time-points"
+},
+{
+"name": "M365_BACKUP_ONE_DRIVE_INFO",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive"
+},
+{
+"name": "M365_BACKUP_VERSION_LIST",
+"path": "/api/v2/m365-backup/users/:userId/onedrive/versions"
+},
+{
+"name": "M365_BACKUP_FILES",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files"
+},
+{
+"name": "M365_BACKUP_FILE_INFO",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files/:itemId"
+},
+{
+"name": "M365_BACKUP_DOWNLOAD",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files/:itemId/content"
+},
+{
+"name": "M365_BACKUP_THUMBNAIL",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files/:itemId/thumbnail"
+},
+{
+"name": "M365_BACKUP_PREVIEW",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files/:itemId/preview"
+},
+{
+"name": "M365_BACKUP_STREAMING_M3U8",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/files/:itemId/streaming/vod.m3u8"
+},
+{
+"name": "M365_BACKUP_ARCHIVE",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/onedrive/versions/:version/archives"
+},
+{
+"name": "M365_BACKUP_ARCHIVE_DOWNLOAD",
+"path": "/api/v2/m365-backup/archives/:archiveId/download"
+},
+{
+"name": "M365_BACKUP_DELETE_ARCHIVE",
+"path": "/api/v2/m365-backup/archives/:archiveId"
+},
+{
+"name": "M365_BACKUP_RESTORE_UCS_TO_NAS",
+"path": "/api/v2/m365-backup/tasks/:taskId/protection/ucs-versions"
+},
+{
+"name": "M365_BACKUP_RESTORE_TO_ONE_DRIVE",
+"path": "/api/v2/m365-backup/tasks/:taskId/onedrive/restorations"
+},
+{
+"name": "M365_BACKUP_RESTORE_TO_ONE_DRIVE_BY_ID",
+"path": "/api/v2/m365-backup/tasks/:taskId/onedrive/restorations/:restoreId"
+},
+{
+"name": "M365_BACKUP_RESTORE_TO_ONE_DRIVE_ERRORS",
+"path": "/api/v2/m365-backup/tasks/:taskId/onedrive/restorations/:restoreId/errors"
+},
+{
+"name": "M365_BACKUP_ERROR_LISTS",
+"path": "/api/v2/m365-backup/error-lists/:errorListPath"
+},
+{
+"name": "M365_EXCHANGE_EXCHANGE_INFO",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange"
+},
+{
+"name": "M365_EXCHANGE_VERSION_LIST",
+"path": "/api/v2/m365-backup/users/:userId/exchange/versions"
+},
+{
+"name": "M365_EXCHANGE_FOLDERS",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/folders"
+},
+{
+"name": "M365_EXCHANGE_MESSAGES",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages"
+},
+{
+"name": "M365_EXCHANGE_MESSAGE_DETAIL",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId"
+},
+{
+"name": "M365_EXCHANGE_MESSAGE_CONTENT",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/content"
+},
+{
+"name": "M365_EXCHANGE_ATTACHMENT_CONTENT",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/attachments/:attachmentId/content"
+},
+{
+"name": "M365_EXCHANGE_ATTACHMENT_THUMBNAIL",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/attachments/:attachmentId/thumbnail"
+},
+{
+"name": "M365_EXCHANGE_ATTACHMENT_PREVIEW",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/attachments/:attachmentId/preview"
+},
+{
+"name": "M365_EXCHANGE_ATTACHMENT_M3U8",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/attachments/:attachmentId/streaming/vod.m3u8"
+},
+{
+"name": "M365_EXCHANGE_ATTACHMENT_MP4",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/messages/:messageId/attachments/:attachmentId/streaming/media.mp4"
+},
+{
+"name": "M365_EXCHANGE_ARCHIVE",
+"path": "/api/v2/m365-backup/tasks/:taskId/users/:userId/exchange/versions/:version/archives"
+},
+{
+"name": "M365_RESTORATIONS_BASE",
+"path": "/api/v2/m365-backup/restorations"
+},
+{
+"name": "M365_RESTORATIONS_BY_ID",
+"path": "/api/v2/m365-backup/restorations/:restorationId"
+},
+{
+"name": "M365_RESTORATIONS_ERRORS",
+"path": "/api/v2/m365-backup/restorations/:restorationId/errors"
+},
+{
+"name": "REMOTE_BACKUP_UCS_OFFSITE_NOTICE",
+"path": "/api/v2/unifi-cloud-storage/offsite-notice"
+},
+{
+"name": "REMOTE_BACKUP_UCS_DISMISS_OFFSITE_NOTICE",
+"path": "/api/v2/unifi-cloud-storage/offsite-notice/dismiss"
+},
+{
+"name": "REMOTE_BACKUP_UCS_VERSIONS",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions"
+},
+{
+"name": "REMOTE_BACKUP_UCS_DRIVES",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions/:version/drives"
+},
+{
+"name": "REMOTE_BACKUP_UCS_FILES",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions/:version/drives/:driveId/files"
+},
+{
+"name": "REMOTE_BACKUP_UCS_FILE_BY_ID",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions/:version/drives/:driveId/files/:itemId"
+},
+{
+"name": "REMOTE_BACKUP_UCS_DOWNLOAD_FILE_BY_ID",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions/:version/drives/:driveId/files/:itemId/content"
+},
+{
+"name": "REMOTE_BACKUP_UCS_RESTORATIONS",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/restorations"
+},
+{
+"name": "REMOTE_BACKUP_UCS_RESTORATION_BY_ID",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/restorations/:restoreId"
+},
+{
+"name": "REMOTE_BACKUP_UCS_ARCHIVES",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/versions/:version/archives"
+},
+{
+"name": "REMOTE_BACKUP_UCS_DELETE_DATA",
+"path": "/api/v2/remote-backup/tasks/:taskId/ucs/data"
+},
+{
+"name": "REMOTE_BACKUP_UCS_INHERITANCE_INFO",
+"path": "/api/v2/remote-backup/ucs/inheritance-info"
+},
+{
+"name": "REMOTE_BACKUP_UCS_DECIDE_INHERITANCE_COMPLETE",
+"path": "/api/v2/remote-backup/ucs/decide-inheritance-complete"
+},
+{
+"name": "REMOTE_BACKUP_ARCHIVE_BY_ID",
+"path": "/api/v2/remote-backup/archives/:archiveId"
+},
+{
+"name": "REMOTE_BACKUP_ARCHIVES_ACTIVE",
+"path": "/api/v2/remote-backup/archives"
+},
+{
+"name": "REMOTE_BACKUP_ARCHIVE_DOWNLOAD",
+"path": "/api/v2/remote-backup/archives/:archiveId/download"
+},
+{
+"name": "REMOTE_BACKUP_RESTORATION_ERRORS_BY_ID",
+"path": "/api/v2/remote-backup/restorations/:restorationId/errors"
+},
+{
+"name": "REMOTE_BACKUP_RESTORATION_ERROR_LISTS",
+"path": "/api/v2/remote-backup/restorations/:restorationId/error-lists"
+},
+{
+"name": "RESOURCES_BATCH_OPERATION",
+"path": "/api/v2/file-batch-operation"
+},
+{
+"name": "RESOURCES_BATCH_OPERATION_BY_ID",
+"path": "/api/v2/file-batch-operation/:asyncId"
+},
+{
+"name": "RESOURCES_RESTORE_SNAPSHOT_ITEM",
+"path": "/api/v2/drives/:driveId/files/:filePath/restore"
+},
+{
+"name": "RESOURCES_FILE_OPERATION",
+"path": "/api/v2/file-operation/:asyncId"
+},
+{
+"name": "RESOURCES_FOLDER_SIZE",
+"path": "/api/v2/drives/:driveId/files/:filePath/size"
+},
+{
+"name": "RESTORE_MISMATCHES",
+"path": "/api/v2/restore/mismatches"
+},
+{
+"name": "RESTORE_MISMATCHES_RESOLVE",
+"path": "/api/v2/restore/mismatches/resolve"
+},
+{
+"name": "SNAPSHOT_ITEMS_COPY",
+"path": "/api/v2/snapshot-items-copy"
+},
+{
+"name": "STORAGE",
+"path": "/api/v2/storage"
+},
+{
+"name": "STORAGE_USAGE",
+"path": "/api/v2/storage/usage"
+},
+{
+"name": "STORAGE_POOLS",
+"path": "/api/v2/storage/pools"
+},
+{
+"name": "STORAGE_POOL_BY_ID",
+"path": "/api/v2/storage/pools/:poolId"
+},
+{
+"name": "STORAGE_POOL_DELETE",
+"path": "/api/v2/storage/pools/:poolId/delete"
+},
+{
+"name": "STORAGE_POOL_RESTORE_SOURCE",
+"path": "/api/v2/storage/pools/:poolId/restore-source"
+},
+{
+"name": "STORAGE_POOL_CACHE",
+"path": "/api/v2/storage/pools/:poolId/cache"
+},
+{
+"name": "STORAGE_POOL_DISK_OFFLINE",
+"path": "/api/v2/storage/pools/:poolId/disks/:slotId/offline"
+},
+{
+"name": "STORAGE_POOL_DISK_ONLINE",
+"path": "/api/v2/storage/pools/:poolId/disks/:slotId/online"
+},
+{
+"name": "STORAGE_POOL_DISK_REPLACE",
+"path": "/api/v2/storage/pools/:poolId/disks/replace"
+},
+{
+"name": "STORAGE_POOL_RAID_GROUP",
+"path": "/api/v2/storage/pools/:poolId/raid-groups/:raidGroupId"
+},
+{
+"name": "STORAGE_ERASE_CACHE",
+"path": "/api/v2/storage/cache-slots/:slotId/erase"
+},
+{
+"name": "STORAGE_DISK_HOT_SPARE",
+"path": "/api/v2/storage/disks/:slotId/hotspare"
+},
+{
+"name": "STORAGE_DISK_HOT_SPARE_CONVERT",
+"path": "/api/v2/storage/disks/:slotId/hotspare/convert"
+},
+{
+"name": "STORAGE_DISK_ERASE",
+"path": "/api/v2/storage/disks/:slotId/erase"
+},
+{
+"name": "STORAGE_ZFS_POOL_CACHE",
+"path": "/api/v2/storage/zfs/pools/cache"
+},
+{
+"name": "STORAGE_ZFS_ERASE_CACHE",
+"path": "/api/v2/storage/zfs/cache-slots/:slotId/erase"
+},
+{
+"name": "STORAGE_DATA_SCRUBBING",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing"
+},
+{
+"name": "STORAGE_START_SCRUBBING",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing/start"
+},
+{
+"name": "STORAGE_PAUSE_SCRUBBING",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing/pause"
+},
+{
+"name": "STORAGE_RESUME_SCRUBBING",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing/resume"
+},
+{
+"name": "STORAGE_STOP_SCRUBBING",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing/cancel"
+},
+{
+"name": "STORAGE_DATA_SCRUBBING_ERROR_LISTS",
+"path": "/api/v2/storage/pools/:poolId/data-scrubbing/error-lists/:errorListPath"
+},
+{
+"name": "SYSLOGS_LOGS",
+"path": "/api/v2/systems/logs"
+},
+{
+"name": "SYSLOGS_LOG_DEFINITIONS",
+"path": "/api/v2/systems/log-definitions"
+},
+{
+"name": "SYSTEMS_DEVICE_INFO",
+"path": "/api/v2/systems/device-info"
+},
+{
+"name": "SYSTEMS_FAN_CONTROL",
+"path": "/api/v2/systems/fan-control"
+},
+{
+"name": "SYSTEMS_EXPANSIONS_INFO",
+"path": "/api/v2/expansions/info"
+},
+{
+"name": "SYSTEMS_REALTIME_NETWORK_IO",
+"path": "/api/v2/systems/network-io"
+},
+{
+"name": "SYSTEMS_ACTIVE_CONNECTIONS",
+"path": "/api/v2/systems/active-connections"
+},
+{
+"name": "UCS_INFO",
+"path": "/api/v2/unifi-cloud-storage/:userId/info"
+},
+{
+"name": "USER_GROUPS",
+"path": "/api/v2/groups"
+},
+{
+"name": "DRIVE_CONTENT_COPY",
+"path": "/api/v2/drive-content-copy"
+},
+{
+"name": "DRIVE_CONTENT_COPY_ERROR_LIST",
+"path": "/api/v2/drive-content-copy/error-lists/:errorListPath"
+}
+]

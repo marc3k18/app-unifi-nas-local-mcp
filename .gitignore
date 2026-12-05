@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+*.env
+!.env.example
+*.pem
+*.key
+id_*
+*_rsa*
+*_ed25519*
+
+# Logs, caches, dumps (may contain IPs or credentials)
+logs/
+*.log
+*.jsonl
+*.json.bak
+dump*/
+*.har
+*.ck
+cookies*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
