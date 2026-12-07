@@ -31,11 +31,17 @@ Passwords, keys and tokens are redacted in responses, and so are the names and e
 
 ## Installation
 
-Python 3.11 or newer.
+### Prerequisites
+
+- Python 3.11 or newer
+- A machine on the same network as your NAS devices (the server calls each NAS directly over HTTPS)
+- A local UniFi OS account on each NAS (see [NAS account](#nas-account) below)
+
+### Steps
 
 ```bash
-git clone https://github.com/marc3k18/Unifi-NAS-Local-MCP.git
-cd Unifi-NAS-Local-MCP
+git clone https://github.com/marc3k18/app-unifi-nas-local-mcp.git
+cd app-unifi-nas-local-mcp
 python3 -m venv venv
 venv/bin/pip install -r requirements.txt
 cp .env.example .env      # then fill in your NAS devices
@@ -45,11 +51,36 @@ venv/bin/python server.py
 
 The server listens with streamable HTTP on `http://<host>:8790/mcp`.
 
-Quick test (reads only):
+Quick test (reads only; a write tool is called without `confirm`, so only its plan is returned). Run it in a second terminal while the server is running, with one of the names from `UNAS_DEVICES`:
 
 ```bash
 venv/bin/python test_server.py http://127.0.0.1:8790/mcp MY-NAS
 ```
+
+On Windows, use `venv\Scripts\python` instead of `venv/bin/python` and set the variables from `.env` in your shell or service manager.
+
+### Connect an MCP client
+
+The server speaks streamable HTTP, so any MCP client that supports HTTP servers can use it. For example, with Claude Code:
+
+```bash
+claude mcp add --transport http unifi-nas http://127.0.0.1:8790/mcp
+```
+
+For clients that only launch stdio servers, put an HTTP-to-stdio bridge such as [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) in between:
+
+```json
+{
+  "mcpServers": {
+    "unifi-nas": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "http://127.0.0.1:8790/mcp"]
+    }
+  }
+}
+```
+
+If the client runs on another machine, set `MCP_HOST=0.0.0.0` and add the host and port it will use (for example `nas-mcp.lan:8790`) to `MCP_ALLOWED_HOSTS`, then read the [Security](#security) section.
 
 ### NAS account
 
@@ -57,12 +88,22 @@ Use a **local UniFi OS account** (not a UI cloud account with two-factor authent
 
 ### systemd service (example)
 
+Save as `/etc/systemd/system/unifi-nas-local-mcp.service`, then run `sudo systemctl daemon-reload && sudo systemctl enable --now unifi-nas-local-mcp`.
+
 ```ini
+[Unit]
+Description=UniFi NAS local MCP server
+After=network-online.target
+Wants=network-online.target
+
 [Service]
 WorkingDirectory=/opt/unifi-nas-local-mcp
 EnvironmentFile=/opt/unifi-nas-local-mcp/.env
 ExecStart=/opt/unifi-nas-local-mcp/venv/bin/python server.py
 Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 ## Security
